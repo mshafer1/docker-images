@@ -1,1 +1,1 @@
-FROM klutchell/dnscrypt-proxy:2.1.20@sha256:9d4e4c1408f71f669ffdc34836d801442dddd7c176838c6d129938d2c1bd95b1
+FROM klutchell/dnscrypt-proxy:v2.1.21@sha256:fb14dc76eb392bba8fe96beecc7d0370cd3cc49944f2da182e9963c2e2575082
